@@ -1,0 +1,23 @@
+[application]
+
+[web.app]
+# The base path for the application. If you deploy your app to https://<username>.github.io/<repo-name>/, set this to "repo-name".
+base_path = ""
+
+# HTML title tag content
+title = "omon_client"
+
+# include `assets` in web platform
+[web.resource]
+
+# Additional CSS style files
+style = []
+
+# Additional JavaScript files
+script = []
+
+[web.resource.dev]
+
+# Javascript code file
+# serve: [dev-server] only
+script = []
